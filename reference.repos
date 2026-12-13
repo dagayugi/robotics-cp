@@ -1,0 +1,5 @@
+repositories:
+  PythonRobotics:
+    type: git
+    url: https://github.com/AtsushiSakai/PythonRobotics.git
+    version: master

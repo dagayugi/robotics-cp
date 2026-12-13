@@ -1,0 +1,15 @@
+[project]
+name = "python-robotics-study"
+version = "0.1.0"
+description = "PythonRobotics algorithm study, verification, and C/C++ porting"
+requires-python = ">=3.12"
+dependencies = [
+    "cvxpy>=1.9.4",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pytest>=9.2.0",
+    "scipy>=1.18.1",
+]
+
+[tool.uv]
+package = false

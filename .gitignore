@@ -1,0 +1,20 @@
+# Reference external repositories (managed via reference.repos / vcstool)
+reference/
+
+# CMake / C / C++ build artifacts
+build/
+build-*/
+*.o
+*.a
+*.so
+compile_commands.json
+
+# Python / uv local environment
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.DS_Store
