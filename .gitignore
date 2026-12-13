@@ -16,5 +16,6 @@ __pycache__/
 *.pyc
 
 # Editor / OS
+.cache/
 .vscode/
 .DS_Store
